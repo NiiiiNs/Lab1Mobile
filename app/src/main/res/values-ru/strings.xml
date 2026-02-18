@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Визитная карточка</string>
+
+    <string name="name">Федоров Максим</string>
+    <string name="group">Б23-191-1зу</string>
+    <string name="contact">maxf773@gmail.com</string>
+    <string name="avatar_desc">Аватар</string>
+</resources>

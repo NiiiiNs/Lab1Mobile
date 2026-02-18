@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:background="@color/background"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/padding_screen_600dp">
+
+    <LinearLayout
+        android:id="@+id/mainBlock"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/contact"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:src="@drawable/avatar"
+
+            android:contentDescription="@string/avatar_desc"
+            android:background="@color/avatar_bg"
+
+            android:layout_width="@dimen/avatar_size_600dp"
+            android:layout_height="@dimen/avatar_size_600dp"
+            android:layout_marginBottom="@dimen/margin_large_600dp"/>
+
+        <TextView
+            android:text="@string/name"
+
+            android:textSize="@dimen/text_name_600dp"
+            android:textColor="@color/text_primary"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_small_600dp"/>
+
+        <TextView
+            android:text="@string/group"
+
+            android:textSize="@dimen/text_normal_600dp"
+            android:textColor="@color/text_secondary"
+            android:textStyle="bold"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_small_600dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/contact"
+        android:text="@string/contact"
+
+        android:textSize="@dimen/text_normal_600dp"
+        android:textColor="@color/text_secondary"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large_600dp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

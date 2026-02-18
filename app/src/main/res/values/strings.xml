@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab1</string>
+
+    <string name="name">Name Surname</string>
+    <string name="group">Group</string>
+    <string name="contact">email@example.com</string>
+    <string name="avatar_desc">Profile Picture</string>
+</resources>
